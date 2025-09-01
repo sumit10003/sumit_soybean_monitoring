@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Data & Models
+data/
+models/
+*.h5
+*.keras
+*.pkl
+
+# Jupyter
+.ipynb_checkpoints/
